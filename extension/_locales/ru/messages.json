@@ -1,0 +1,188 @@
+{
+  "extName": {
+    "message": "Tab Deactivator"
+  },
+  "extDesc": {
+    "message": "Выгружает неактивные вкладки из памяти. Нативная выгрузка Chrome: без подмены страниц и без доступа к сайтам."
+  },
+  "actionTitle": {
+    "message": "Tab Deactivator"
+  },
+  "commandDiscardOthers": {
+    "message": "Выгрузить остальные вкладки в текущем окне"
+  },
+  "badgeTitle": {
+    "message": "Tab Deactivator — можно выгрузить: $1"
+  },
+  "badgePaused": {
+    "message": "Tab Deactivator — пауза"
+  },
+  "menuDiscardTab": {
+    "message": "Выгрузить эту вкладку сейчас"
+  },
+  "menuDiscardOthers": {
+    "message": "Выгрузить остальные вкладки в этом окне"
+  },
+  "menuToggleSite": {
+    "message": "Добавить или убрать сайт из исключений"
+  },
+  "statusOn": {
+    "message": "Выгружает вкладки после $1 простоя"
+  },
+  "statusOff": {
+    "message": "Автовыгрузка выключена"
+  },
+  "statusPaused": {
+    "message": "Пауза до $1"
+  },
+  "statusSub": {
+    "message": "Проверка в $1 · каждые $2"
+  },
+  "candidatesTitle": {
+    "message": "Можно выгрузить: $1"
+  },
+  "candidatesNone": {
+    "message": "Сейчас нечего выгружать"
+  },
+  "candidatesNoneHint": {
+    "message": "Вкладка станет доступной для выгрузки после $1 простоя."
+  },
+  "candidateIdle": {
+    "message": "простой $1"
+  },
+  "moreCandidates": {
+    "message": "ещё $1"
+  },
+  "runNow": {
+    "message": "Выгрузить неактивные"
+  },
+  "runNowBusy": {
+    "message": "Выгружаю…"
+  },
+  "pause1h": {
+    "message": "Пауза на 1 ч"
+  },
+  "resume": {
+    "message": "Продолжить"
+  },
+  "settingsLink": {
+    "message": "Настройки"
+  },
+  "totalDiscarded": {
+    "message": "Всего выгружено: $1"
+  },
+  "nextChecksoon": {
+    "message": "проверяю…"
+  },
+  "toastDiscarded": {
+    "message": "Выгружено вкладок: $1"
+  },
+  "toastNothing": {
+    "message": "Нечего выгружать"
+  },
+  "toastRefused": {
+    "message": "Chrome не дал выгрузить вкладок: $1"
+  },
+  "optionsTitle": {
+    "message": "Настройки Tab Deactivator"
+  },
+  "optionsSubtitle": {
+    "message": "Неактивные вкладки выгружаются из памяти и загружаются снова, когда вы к ним возвращаетесь."
+  },
+  "welcomeTitle": {
+    "message": "Всё готово"
+  },
+  "welcomeBody": {
+    "message": "Вкладки выгружаются автоматически после заданного простоя. Вкладка остаётся на месте — выгружается только её содержимое. Закреплённые, звучащие и защищённые вкладки не трогаются."
+  },
+  "settingEnabled": {
+    "message": "Автовыгрузка"
+  },
+  "settingEnabledHint": {
+    "message": "Если выключить, останутся только ручные кнопки и контекстное меню."
+  },
+  "timeoutLabel": {
+    "message": "Выгружать через"
+  },
+  "timeoutHint": {
+    "message": "Сколько вкладка должна простоять в фоне, прежде чем её содержимое выгрузится."
+  },
+  "minutesShort": {
+    "message": "мин"
+  },
+  "checkEvery": {
+    "message": "Расширение проверяет вкладки каждые $1."
+  },
+  "protectionTitle": {
+    "message": "Не выгружать"
+  },
+  "protectPinned": {
+    "message": "Закреплённые вкладки"
+  },
+  "protectPinnedHint": {
+    "message": "Закреплённые вкладки обычно держат под рукой."
+  },
+  "protectAudible": {
+    "message": "Вкладки со звуком"
+  },
+  "protectAudibleHint": {
+    "message": "Музыка и звонки продолжат играть; вкладка выгрузится после того, как звук стихнет."
+  },
+  "protectAutoDiscardable": {
+    "message": "Вкладки с запретом выгрузки"
+  },
+  "protectAutoDiscardableHint": {
+    "message": "Вкладки, у которых в chrome://discards отключён флаг автоматической выгрузки."
+  },
+  "protectLocalFiles": {
+    "message": "Локальные файлы (file://)"
+  },
+  "protectLocalFilesHint": {
+    "message": "PDF и документы, открытые с диска."
+  },
+  "whitelistLabel": {
+    "message": "Исключения"
+  },
+  "whitelistHint": {
+    "message": "Одно правило на строку. Эти вкладки никогда не выгружаются автоматически."
+  },
+  "whitelistExamples": {
+    "message": "Примеры: example.com · *.example.com · example.com/path* · https://example.com/*"
+  },
+  "whitelistPlaceholder": {
+    "message": "mail.google.com\ndocs.google.com\n*.bank.example"
+  },
+  "limitsTitle": {
+    "message": "Темп"
+  },
+  "maxPerRunLabel": {
+    "message": "Выгружать за одну проверку не более"
+  },
+  "maxPerRunHint": {
+    "message": "Чтобы большая уборка не подвешивала браузер."
+  },
+  "saveButton": {
+    "message": "Сохранить"
+  },
+  "savedToast": {
+    "message": "Сохранено"
+  },
+  "resetButton": {
+    "message": "Сбросить настройки"
+  },
+  "resetConfirm": {
+    "message": "Сбросить все настройки до значений по умолчанию?"
+  },
+  "limitsNoteTitle": {
+    "message": "Что сохраняет выгруженная вкладка"
+  },
+  "limitsNoteBody": {
+    "message": "Вкладка сохраняет адрес, заголовок, значок и историю. Сама страница загружается заново при возврате, поэтому позиция прокрутки и несохранённые формы могут потеряться — важные сайты добавьте в исключения. Активную вкладку Chrome не выгружает, а вкладки в сохранённых группах выгрузить нельзя."
+  },
+  "openDiscards": {
+    "message": "Открыть chrome://discards"
+  },
+  "versionLine": {
+    "message": "Версия $1"
+  }
+}

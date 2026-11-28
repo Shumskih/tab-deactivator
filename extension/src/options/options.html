@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tab Deactivator settings</title>
+    <link rel="stylesheet" href="../ui.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="page-head">
+        <div class="brand">
+          <img src="../icons/icon48.png" alt="" width="40" height="40" />
+          <div>
+            <h1 data-i18n="optionsTitle">Tab Deactivator settings</h1>
+            <p class="hint" data-i18n="optionsSubtitle"></p>
+          </div>
+        </div>
+        <span class="version hint" id="version"></span>
+      </header>
+
+      <section class="card welcome" id="welcome" hidden>
+        <h2 data-i18n="welcomeTitle">Ready to go</h2>
+        <p data-i18n="welcomeBody"></p>
+      </section>
+
+      <form id="form" novalidate>
+        <section class="card setting">
+          <div class="setting-text">
+            <label class="setting-title" for="enabled" data-i18n="settingEnabled">Auto-discard</label>
+            <p class="hint" data-i18n="settingEnabledHint"></p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="enabled" />
+            <span class="track"><span class="thumb"></span></span>
+          </label>
+        </section>
+
+        <section class="card block">
+          <h2 data-i18n="timeoutLabel">Discard after</h2>
+          <p class="hint" data-i18n="timeoutHint"></p>
+          <div class="timeout-row">
+            <div class="number-field">
+              <input type="number" id="timeout" min="1" max="1440" step="1" inputmode="numeric" />
+              <span class="unit" data-i18n="minutesShort">min</span>
+            </div>
+            <div class="chips" id="chips"></div>
+          </div>
+          <p class="hint" id="checkEvery"></p>
+        </section>
+
+        <section class="card block">
+          <h2 data-i18n="protectionTitle">Never discard</h2>
+          <div class="setting">
+            <div class="setting-text">
+              <label class="setting-title" for="protectPinned" data-i18n="protectPinned"></label>
+              <p class="hint" data-i18n="protectPinnedHint"></p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="protectPinned" />
+              <span class="track"><span class="thumb"></span></span>
+            </label>
+          </div>
+          <div class="setting">
+            <div class="setting-text">
+              <label class="setting-title" for="protectAudible" data-i18n="protectAudible"></label>
+              <p class="hint" data-i18n="protectAudibleHint"></p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="protectAudible" />
+              <span class="track"><span class="thumb"></span></span>
+            </label>
+          </div>
+          <div class="setting">
+            <div class="setting-text">
+              <label class="setting-title" for="protectAutoDiscardable" data-i18n="protectAutoDiscardable"></label>
+              <p class="hint" data-i18n="protectAutoDiscardableHint"></p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="protectAutoDiscardable" />
+              <span class="track"><span class="thumb"></span></span>
+            </label>
+          </div>
+          <div class="setting">
+            <div class="setting-text">
+              <label class="setting-title" for="protectLocalFiles" data-i18n="protectLocalFiles"></label>
+              <p class="hint" data-i18n="protectLocalFilesHint"></p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="protectLocalFiles" />
+              <span class="track"><span class="thumb"></span></span>
+            </label>
+          </div>
+        </section>
+
+        <section class="card block">
+          <h2 data-i18n="whitelistLabel">Exceptions</h2>
+          <p class="hint" data-i18n="whitelistHint"></p>
+          <textarea id="whitelist" rows="6" spellcheck="false" data-i18n-placeholder="whitelistPlaceholder"></textarea>
+          <p class="hint" data-i18n="whitelistExamples"></p>
+        </section>
+
+        <section class="card block">
+          <h2 data-i18n="limitsTitle">Pace</h2>
+          <div class="setting">
+            <div class="setting-text">
+              <label class="setting-title" for="maxPerRun" data-i18n="maxPerRunLabel"></label>
+              <p class="hint" data-i18n="maxPerRunHint"></p>
+            </div>
+            <input class="small-number" type="number" id="maxPerRun" min="1" max="50" step="1" inputmode="numeric" />
+          </div>
+        </section>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="saveButton">Save</button>
+          <button type="button" class="btn" id="reset" data-i18n="resetButton">Reset to defaults</button>
+          <span class="toast" id="toast" role="status" hidden></span>
+        </div>
+      </form>
+
+      <section class="card block note">
+        <h2 data-i18n="limitsNoteTitle"></h2>
+        <p data-i18n="limitsNoteBody"></p>
+        <button type="button" class="link" id="openDiscards" data-i18n="openDiscards"></button>
+      </section>
+    </div>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

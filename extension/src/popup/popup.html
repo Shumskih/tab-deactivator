@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tab Deactivator</title>
+    <link rel="stylesheet" href="../ui.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <img src="../icons/icon32.png" alt="" width="24" height="24" />
+        <span class="brand-name">Tab Deactivator</span>
+      </div>
+      <label class="switch" title="Auto-discard">
+        <input type="checkbox" id="enabled" aria-label="Auto-discard" />
+        <span class="track"><span class="thumb"></span></span>
+      </label>
+    </header>
+
+    <section class="status card" aria-live="polite">
+      <div class="status-line">
+        <span class="dot" id="statusDot"></span>
+        <span class="status-text" id="statusText">…</span>
+      </div>
+      <div class="hint" id="statusSub"></div>
+    </section>
+
+    <section class="candidates">
+      <div class="section-head">
+        <h2 id="candidatesTitle">Ready to discard</h2>
+      </div>
+      <ul class="list" id="list"></ul>
+    </section>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="runNow" type="button">Discard inactive tabs</button>
+      <button class="btn" id="pauseBtn" type="button">Pause 1 hour</button>
+    </div>
+
+    <footer class="foot">
+      <span class="hint" id="total"></span>
+      <button class="link" id="openOptions" type="button">Settings</button>
+    </footer>
+
+    <div class="toast" id="toast" role="status" hidden></div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

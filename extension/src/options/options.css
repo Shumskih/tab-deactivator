@@ -1,0 +1,260 @@
+body {
+  background: var(--bg-soft);
+  min-height: 100vh;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 72px;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.brand {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.brand img {
+  border-radius: 10px;
+  flex: none;
+}
+
+.brand h1 {
+  font-size: 21px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.brand .hint {
+  max-width: 52ch;
+  font-size: 13px;
+}
+
+.version {
+  white-space: nowrap;
+  padding-top: 4px;
+}
+
+.welcome {
+  padding: 16px 18px;
+  margin-bottom: 16px;
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: none;
+}
+
+.welcome h2 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card.block {
+  padding: 18px;
+}
+
+.card.block > h2 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.card.block > .hint {
+  margin-bottom: 12px;
+}
+
+.setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 18px;
+}
+
+.card.block > .setting {
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  margin-top: 12px;
+}
+
+.card.block > .setting:first-of-type {
+  border-top: 0;
+  margin-top: 0;
+  padding-top: 4px;
+}
+
+.card.setting {
+  box-shadow: var(--shadow);
+}
+
+.setting-text {
+  min-width: 0;
+}
+
+.setting-title {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.timeout-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.number-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 4px 10px;
+  background: var(--bg);
+}
+
+.number-field input {
+  width: 64px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 4px 0;
+  text-align: right;
+}
+
+.number-field input:focus {
+  outline: none;
+}
+
+.number-field:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.unit {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.chip.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 112px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--bg);
+  color: inherit;
+  font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  margin: 4px 0 8px;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.small-number {
+  width: 72px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 7px 10px;
+  background: var(--bg);
+  color: inherit;
+  font: inherit;
+  text-align: right;
+}
+
+.small-number:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.form-actions {
+  position: sticky;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.form-actions .toast {
+  margin-left: auto;
+}
+
+.note {
+  margin-top: 18px;
+  background: var(--bg-raised);
+}
+
+.note p {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 560px) {
+  .wrap {
+    padding: 24px 12px 56px;
+  }
+
+  .setting {
+    align-items: flex-start;
+  }
+
+  .page-head {
+    flex-direction: column;
+  }
+}

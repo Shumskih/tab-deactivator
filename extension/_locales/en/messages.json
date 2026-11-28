@@ -1,0 +1,190 @@
+{
+  "extName": {
+    "message": "Tab Deactivator",
+    "description": "Extension name."
+  },
+  "extDesc": {
+    "message": "Discards idle tabs to free memory. Uses Chrome's native tab discard: no page replacement, no site access, no remote code.",
+    "description": "Extension description shown in the store and on chrome://extensions."
+  },
+  "actionTitle": {
+    "message": "Tab Deactivator"
+  },
+  "commandDiscardOthers": {
+    "message": "Discard other tabs in the current window"
+  },
+  "badgeTitle": {
+    "message": "Tab Deactivator — $1 tab(s) ready to discard"
+  },
+  "badgePaused": {
+    "message": "Tab Deactivator — paused"
+  },
+  "menuDiscardTab": {
+    "message": "Discard this tab now"
+  },
+  "menuDiscardOthers": {
+    "message": "Discard other tabs in this window"
+  },
+  "menuToggleSite": {
+    "message": "Add or remove this site from exceptions"
+  },
+  "statusOn": {
+    "message": "Discards tabs after $1 idle"
+  },
+  "statusOff": {
+    "message": "Auto-discard is off"
+  },
+  "statusPaused": {
+    "message": "Paused until $1"
+  },
+  "statusSub": {
+    "message": "Next check $1 · every $2"
+  },
+  "candidatesTitle": {
+    "message": "Ready to discard: $1"
+  },
+  "candidatesNone": {
+    "message": "Nothing to discard right now"
+  },
+  "candidatesNoneHint": {
+    "message": "A tab becomes eligible after $1 of inactivity."
+  },
+  "candidateIdle": {
+    "message": "idle $1"
+  },
+  "moreCandidates": {
+    "message": "+$1 more"
+  },
+  "runNow": {
+    "message": "Discard inactive tabs"
+  },
+  "runNowBusy": {
+    "message": "Discarding…"
+  },
+  "pause1h": {
+    "message": "Pause 1 hour"
+  },
+  "resume": {
+    "message": "Resume"
+  },
+  "settingsLink": {
+    "message": "Settings"
+  },
+  "totalDiscarded": {
+    "message": "$1 discarded in total"
+  },
+  "nextChecksoon": {
+    "message": "checking…"
+  },
+  "toastDiscarded": {
+    "message": "Discarded tabs: $1"
+  },
+  "toastNothing": {
+    "message": "Nothing to discard"
+  },
+  "toastRefused": {
+    "message": "Chrome refused to discard $1 tab(s)"
+  },
+  "optionsTitle": {
+    "message": "Tab Deactivator settings"
+  },
+  "optionsSubtitle": {
+    "message": "Idle tabs are unloaded from memory and reload when you return to them."
+  },
+  "welcomeTitle": {
+    "message": "Ready to go"
+  },
+  "welcomeBody": {
+    "message": "Tabs are discarded automatically after the timeout. The tab stays in place — only its content is unloaded. Pinned, audible and protected tabs are left alone."
+  },
+  "settingEnabled": {
+    "message": "Auto-discard"
+  },
+  "settingEnabledHint": {
+    "message": "When off, only the manual buttons and the context menu work."
+  },
+  "timeoutLabel": {
+    "message": "Discard after"
+  },
+  "timeoutHint": {
+    "message": "How long a tab must stay in the background before it is unloaded."
+  },
+  "minutesShort": {
+    "message": "min"
+  },
+  "checkEvery": {
+    "message": "The extension checks tabs every $1."
+  },
+  "protectionTitle": {
+    "message": "Never discard"
+  },
+  "protectPinned": {
+    "message": "Pinned tabs"
+  },
+  "protectPinnedHint": {
+    "message": "Pinned tabs usually hold things you keep at hand."
+  },
+  "protectAudible": {
+    "message": "Tabs playing audio"
+  },
+  "protectAudibleHint": {
+    "message": "Music and calls keep playing; a tab is discarded after it goes quiet."
+  },
+  "protectAutoDiscardable": {
+    "message": "Tabs marked as non-discardable"
+  },
+  "protectAutoDiscardableHint": {
+    "message": "Tabs with the auto-discard flag turned off in chrome://discards."
+  },
+  "protectLocalFiles": {
+    "message": "Local files (file://)"
+  },
+  "protectLocalFilesHint": {
+    "message": "PDFs and documents opened from disk."
+  },
+  "whitelistLabel": {
+    "message": "Exceptions"
+  },
+  "whitelistHint": {
+    "message": "One rule per line. These tabs are never discarded automatically."
+  },
+  "whitelistExamples": {
+    "message": "Examples: example.com · *.example.com · example.com/path* · https://example.com/*"
+  },
+  "whitelistPlaceholder": {
+    "message": "mail.google.com\ndocs.google.com\n*.bank.example"
+  },
+  "limitsTitle": {
+    "message": "Pace"
+  },
+  "maxPerRunLabel": {
+    "message": "Discard at most per check"
+  },
+  "maxPerRunHint": {
+    "message": "Keeps a large cleanup from making the browser janky."
+  },
+  "saveButton": {
+    "message": "Save"
+  },
+  "savedToast": {
+    "message": "Saved"
+  },
+  "resetButton": {
+    "message": "Reset to defaults"
+  },
+  "resetConfirm": {
+    "message": "Reset all settings to defaults?"
+  },
+  "limitsNoteTitle": {
+    "message": "What a discarded tab keeps"
+  },
+  "limitsNoteBody": {
+    "message": "The tab keeps its address, title, favicon and history. The page itself reloads on return, so scroll position and unsaved form input can be lost — add important sites to the exceptions. Chrome never discards the active tab, and tabs in saved tab groups cannot be discarded."
+  },
+  "openDiscards": {
+    "message": "Open chrome://discards"
+  },
+  "versionLine": {
+    "message": "Version $1"
+  }
+}
